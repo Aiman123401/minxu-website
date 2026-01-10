@@ -4,153 +4,496 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>About Us - MinXu</title>
-    <link rel="stylesheet" href="css/style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
 </head>
 <body>
-    <nav class="navbar">
-        <div class="container">
-            <div class="logo">
-                <img src="images/logo.png" alt="MinXu Logo" class="logo-img">
+    <!-- Top Navigation Bar - UPGRADED -->
+    <nav class="top-nav">
+        <div class="top-nav-container">
+            <!-- Logo -->
+            <a href="index.html" class="logo">
+                <!-- LOGO IMAGE - Add your logo to images/logo/logo.png -->
+                <img src="images/logo/logo.png" alt="MinXu Logo" class="logo-image" onerror="this.style.display='none'; this.nextElementSibling.style.display='inline-block';">
+                <span class="logo-icon" style="display: none;">🍦</span>
                 <span class="logo-text">MinXu</span>
+            </a>
+            
+            <!-- Desktop Navigation (Full Menu Bar) -->
+            <div class="desktop-nav">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="about.html" class="nav-link active">About Us</a>
+                <a href="menu.html" class="nav-link">Menu</a>
+                <a href="find-us.html" class="nav-link">Find Us</a>
+                <a href="customer-review.html" class="nav-link">Reviews</a>
+                <a href="contact.html" class="nav-link">Contact</a>
             </div>
-            <ul class="nav-menu">
-                <li><a href="index.html">Home</a></li>
-                <li><a href="about.html" class="active">About Us</a></li>
-                <li><a href="menu.html">Menu</a></li>
-                <li><a href="find-us.html">Find Us</a></li>
-                <li><a href="reviews.html">Reviews</a></li>
-                <li><a href="news.html">News & Promos</a></li>
-                <li><a href="contact.html">Contact</a></li>
-            </ul>
-            <div class="hamburger">
-                <span></span>
-                <span></span>
-                <span></span>
+
+            <!-- Right Actions (Cart & Login) -->
+            <div class="nav-actions">
+                <button class="cart-btn" id="cartBtn" onclick="openCart()">
+                    <span class="cart-icon">🛒</span>
+                    <span class="cart-count" id="cartCount">0</span>
+                </button>
+                <button class="login-btn" id="loginBtn">
+                    <span class="user-icon">👤</span>
+                    <span class="login-text">Login</span>
+                </button>
             </div>
+
+            <!-- Mobile Menu Toggle (Hamburger) -->
+            <button class="mobile-menu-toggle" id="mobileMenuBtn">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+
+        <!-- Mobile Navigation (Hidden by default, shown on mobile) -->
+        <div class="mobile-nav" id="mobileNav">
+            <a href="index.html" class="mobile-nav-link">Home</a>
+            <a href="about.html" class="mobile-nav-link active">About Us</a>
+            <a href="menu.html" class="mobile-nav-link">Menu</a>
+            <a href="find-us.html" class="mobile-nav-link">Find Us</a>
+            <a href="customer-review.html" class="mobile-nav-link">Reviews</a>
+            <a href="contact.html" class="mobile-nav-link">Contact</a>
         </div>
     </nav>
 
-    <section class="page-header">
-        <div class="container">
-            <h1>About MinXu</h1>
-            <p>Your happiness is our mission</p>
-        </div>
-    </section>
+    <!-- Page Header -->
+    <div class="page-header">
+        <h1>About MinXu</h1>
+        <p>Our Story, Mission & Values</p>
+    </div>
 
-    <section class="about-content">
-        <div class="container">
-            <div class="about-grid">
-                <div class="about-text">
-                    <h2>Who We Are</h2>
-                    <p>MinXu is a fast-growing company with a bright future that focuses on selling affordable desserts and drinks. We offer a quick serving brand that specializes in two main products which are our hot selling signature creamy and soft ice cream and wide range of flavorful, freshly prepared iced teas.</p>
-                    <p>With this, we believe that everyone deserves glimpse of moment to taste deliciousness of our products every single day and our whole business has been built around to make that belief a reality.</p>
+    <!-- Hero Story Section -->
+    <section class="about-hero-section">
+        <div class="content-container">
+            <div class="about-hero-content">
+                <div class="about-hero-image">
+                    <div class="image-frame">
+                        <!-- ABOUT PAGE - Hero Image -->
+                        <img src="images/about/hero-image.jpg" alt="MinXu Store" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div class="image-placeholder" style="display: none;">
+                            <div class="placeholder-content">🍦<br>Add hero-image.jpg<br>to images/about/</div>
+                        </div>
+                    </div>
                 </div>
-                <div class="about-image">
-                    <img src="images/about-image.jpg" alt="MinXu Store" style="border-radius: 15px; width: 100%;">
+                <div class="about-hero-text">
+                    <h2 class="hero-title">About Us</h2>
+                    <p class="hero-description">A fast-growing company with a bright future that focuses on selling affordable desserts and drinks. We offer a quick serving brand that specializes in two main products: our hot-selling signature creamy and soft ice cream, and a wide range of flavorful, freshly prepared iced teas. We believe that everyone deserves a glimpse of moment to taste the deliciousness of our products every single day, and our whole business has been built around making that belief a reality.</p>
+                    <div class="hero-stats">
+                        <div class="stat-box">
+                            <div class="stat-number">9+</div>
+                            <div class="stat-label">Store Locations</div>
+                        </div>
+                        <div class="stat-box">
+                            <div class="stat-number">2,500+</div>
+                            <div class="stat-label">Happy Customers</div>
+                        </div>
+                        <div class="stat-box">
+                            <div class="stat-number">40+</div>
+                            <div class="stat-label">Menu Items</div>
+                        </div>
+                        <div class="stat-box">
+                            <div class="stat-number">4.8</div>
+                            <div class="stat-label">Average Rating</div>
+                        </div>
+                    </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <section class="mission-vision">
-        <div class="container">
-            <div class="mv-grid">
-                <div class="mv-card">
-                    <i class="fas fa-bullseye"></i>
-                    <h3>Our Mission</h3>
+    <!-- Our Promise Section -->
+    <section class="promise-section-enhanced">
+        <div class="content-container">
+            <div class="section-header">
+                <h2 class="section-title">Our Promise to You</h2>
+                <p class="section-subtitle">Four core commitments that drive everything we do</p>
+            </div>
+            <div class="promise-grid-enhanced">
+                <div class="promise-card-enhanced">
+                    <div class="promise-icon-wrapper">
+                        <div class="promise-icon">✨</div>
+                    </div>
+                    <h3>Premium Quality</h3>
+                    <p>Fresh ingredients and consistent taste across all stores. Every product is carefully crafted to ensure exceptional quality.</p>
+                    <div class="promise-features">
+                        <span class="feature-tag">100% Fresh</span>
+                        <span class="feature-tag">Daily Made</span>
+                    </div>
+                </div>
+                <div class="promise-card-enhanced">
+                    <div class="promise-icon-wrapper">
+                        <div class="promise-icon">💰</div>
+                    </div>
+                    <h3>Affordable Prices</h3>
+                    <p>Quality treats that everyone can enjoy every day. We've optimized our operations to bring you premium quality at affordable prices.</p>
+                    <div class="promise-features">
+                        <span class="feature-tag">From RM 3.50</span>
+                        <span class="feature-tag">Best Value</span>
+                    </div>
+                </div>
+                <div class="promise-card-enhanced">
+                    <div class="promise-icon-wrapper">
+                        <div class="promise-icon">⚡</div>
+                    </div>
+                    <h3>Fast Service</h3>
+                    <p>Quick and friendly service to save your time. Our efficient team ensures you get your favorite treats in minutes.</p>
+                    <div class="promise-features">
+                        <span class="feature-tag">3 Min Average</span>
+                        <span class="feature-tag">Express Service</span>
+                    </div>
+                </div>
+                <div class="promise-card-enhanced">
+                    <div class="promise-icon-wrapper">
+                        <div class="promise-icon">😊</div>
+                    </div>
+                    <h3>Customer Joy</h3>
+                    <p>Creating happy moments with every visit. Your satisfaction is our top priority, and we're committed to making every experience memorable.</p>
+                    <div class="promise-features">
+                        <span class="feature-tag">100% Satisfaction</span>
+                        <span class="feature-tag">Happy Moments</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mission & Vision Section -->
+    <section class="mission-vision-section">
+        <div class="content-container">
+            <div class="mission-vision-grid">
+                <div class="mission-card">
+                    <div class="mission-header">
+                        <div class="mission-icon">🎯</div>
+                        <h2>Our Mission</h2>
+                    </div>
+                    <div class="mission-content">
+                        <p class="mission-intro">To make premium quality desserts and beverages accessible to everyone, every day.</p>
+                        <div class="mission-goals">
+                            <div class="goal-item">
+                                <div class="goal-check">✓</div>
+                                <div class="goal-text">
+                                    <h4>Affordable Excellence</h4>
+                                    <p>To always offer high-quality delicious ice cream and drinks at the lowest possible prices</p>
+                                </div>
+                            </div>
+                            <div class="goal-item">
+                                <div class="goal-check">✓</div>
+                                <div class="goal-text">
+                                    <h4>Exceptional Experience</h4>
+                                    <p>To give every customer a fast, friendly and joyful experience</p>
+                                </div>
+                            </div>
+                            <div class="goal-item">
+                                <div class="goal-check">✓</div>
+                                <div class="goal-text">
+                                    <h4>Consistent Quality</h4>
+                                    <p>To keep our product tasting the same and excellent in every single store</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="vision-card">
+                    <div class="vision-header">
+                        <div class="vision-icon">🚀</div>
+                        <h2>Our Vision</h2>
+                    </div>
+                    <div class="vision-content">
+                        <p class="vision-intro">To become the leading affordable dessert brand across Malaysia and beyond.</p>
+                        <div class="vision-goals">
+                            <div class="goal-item">
+                                <div class="goal-check">✓</div>
+                                <div class="goal-text">
+                                    <h4>Market Leadership</h4>
+                                    <p>To become the market leader in simple, affordable sweet treats across the entire region</p>
+                                </div>
+                            </div>
+                            <div class="goal-item">
+                                <div class="goal-check">✓</div>
+                                <div class="goal-text">
+                                    <h4>Wide Accessibility</h4>
+                                    <p>To make sure a MinXu store is close by and easy to find in every town or city</p>
+                                </div>
+                            </div>
+                            <div class="goal-item">
+                                <div class="goal-check">✓</div>
+                                <div class="goal-text">
+                                    <h4>Brand Recognition</h4>
+                                    <p>To be known as the brand that stands for reliable quality and incredible value</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section class="why-choose-section">
+        <div class="content-container">
+            <div class="section-header">
+                <h2 class="section-title">Why Choose MinXu?</h2>
+                <p class="section-subtitle">Discover what makes us special</p>
+            </div>
+            <div class="why-choose-grid">
+                <div class="why-item">
+                    <div class="why-icon">🏆</div>
+                    <h3>Award-Winning Quality</h3>
+                    <p>Recognized for excellence in taste and service quality across all our locations.</p>
+                </div>
+                <div class="why-item">
+                    <div class="why-icon">🌱</div>
+                    <h3>Fresh Daily</h3>
+                    <p>All our products are made fresh daily using premium ingredients sourced from trusted suppliers.</p>
+                </div>
+                <div class="why-item">
+                    <div class="why-icon">👥</div>
+                    <h3>Community Focused</h3>
+                    <p>We're committed to serving our local communities with affordable, quality treats for everyone.</p>
+                </div>
+                <div class="why-item">
+                    <div class="why-icon">🔄</div>
+                    <h3>Consistent Everywhere</h3>
+                    <p>Same great taste and quality at every MinXu location - you know exactly what you're getting.</p>
+                </div>
+                <div class="why-item">
+                    <div class="why-icon">💝</div>
+                    <h3>Member Benefits</h3>
+                    <p>Join our membership program for exclusive discounts, rewards, and special promotions.</p>
+                </div>
+                <div class="why-item">
+                    <div class="why-icon">🌍</div>
+                    <h3>Growing Network</h3>
+                    <p>Expanding rapidly across Malaysia - more locations coming soon to serve you better.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer - Enhanced -->
+    <footer class="footer-enhanced">
+        <div class="footer-container">
+            <div class="footer-main">
+                <div class="footer-column footer-brand">
+                    <div class="footer-logo">
+                        <!-- FOOTER LOGO IMAGE - Add your logo to images/logo/logo.png -->
+                        <img src="images/logo/logo.png" alt="MinXu Logo" class="logo-image footer-logo-img" onerror="this.style.display='none'; this.nextElementSibling.style.display='inline-block';">
+                        <span class="logo-icon" style="display: none;">🍦</span>
+                        <span class="logo-text">MinXu</span>
+                    </div>
+                    <p>Making happiness accessible through premium quality desserts and beverages at affordable prices. Join thousands of satisfied customers who trust MinXu for their daily sweet treats.</p>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Quick Links</h3>
                     <ul>
-                        <li>To always offer high-quality delicious ice cream and drinks at the lowest possible prices</li>
-                        <li>To give every customer a fast, friendly and joyful experience</li>
-                        <li>To keep our product tasting the same and excellent in every single store</li>
+                        <li><a href="about.html">About MinXu</a></li>
+                        <li><a href="menu.html">Our Menu</a></li>
+                        <li><a href="find-us.html">Store Locations</a></li>
+                        <li><a href="customer-review.html">Customer Reviews</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="contact.html#message">Career Opportunities</a></li>
                     </ul>
                 </div>
                 
-                <div class="mv-card">
-                    <i class="fas fa-eye"></i>
-                    <h3>Our Vision</h3>
+                <div class="footer-column">
+                    <h3>Customer Service</h3>
                     <ul>
-                        <li>To become the market leader in simple, affordable sweet treats across the entire region</li>
-                        <li>To make sure a MinXu store is close by and easy to find in every town or city</li>
-                        <li>To be known as the brand that stands for reliable quality and incredible value</li>
+                        <li><a href="contact.html#faq">FAQ & Help Center</a></li>
+                        <li><a href="contact.html#message">Franchise Inquiry</a></li>
+                        <li><a href="customer-review.html#write-review">Feedback Form</a></li>
                     </ul>
                 </div>
-            </div>
-        </div>
-    </section>
-
-    <section class="values-section">
-        <div class="container">
-            <h2 class="section-title">Our Values</h2>
-            <div class="values-grid">
-                <div class="value-card">
-                    <i class="fas fa-heart"></i>
-                    <h3>Quality First</h3>
-                    <p>We never compromise on the quality of our ingredients and preparation methods</p>
-                </div>
-                <div class="value-card">
-                    <i class="fas fa-dollar-sign"></i>
-                    <h3>Affordability</h3>
-                    <p>Everyone deserves access to delicious treats without breaking the bank</p>
-                </div>
-                <div class="value-card">
-                    <i class="fas fa-smile"></i>
-                    <h3>Customer Joy</h3>
-                    <p>Every customer interaction should bring a smile and create happiness</p>
-                </div>
-                <div class="value-card">
-                    <i class="fas fa-bolt"></i>
-                    <h3>Efficiency</h3>
-                    <p>Fast service without compromising quality is our standard</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <footer class="footer">
-        <div class="container">
-            <div class="footer-content">
-                <div class="footer-section">
-                    <h3>MinXu</h3>
-                    <p>Making happiness affordable, one scoop at a time.</p>
-                    <div class="social-links">
-                        <a href="#"><i class="fab fa-facebook"></i></a>
-                        <a href="#"><i class="fab fa-instagram"></i></a>
-                        <a href="#"><i class="fab fa-twitter"></i></a>
-                        <a href="#"><i class="fab fa-tiktok"></i></a>
+                
+                <div class="footer-column">
+                    <h3>Get In Touch</h3>
+                    <ul class="contact-info">
+                        <li>
+                            <span class="contact-icon">📧</span>
+                            <span>minxuhq@gmail.com</span>
+                        </li>
+                        <li>
+                            <span class="contact-icon">📍</span>
+                            <span>Merbok, Kedah, Malaysia</span>
+                        </li>
+                        <li>
+                            <span class="contact-icon">⏰</span>
+                            <span>Daily: 10:00 AM - 10:00 PM</span>
+                        </li>
+                    </ul>
+                    <div class="newsletter-signup">
+                        <h4>Newsletter</h4>
+                        <p style="font-size: 13px; margin-bottom: 10px; color: rgba(255,255,255,0.8);">Get updates & exclusive offers</p>
+                        <form class="newsletter-form" onsubmit="handleNewsletter(event)">
+                            <input type="email" placeholder="Enter your email" required>
+                            <button type="submit">Subscribe</button>
+                        </form>
                     </div>
                 </div>
-                <div class="footer-section">
-                    <h4>Quick Links</h4>
-                    <ul>
-                        <li><a href="about.html">About Us</a></li>
-                        <li><a href="menu.html">Menu</a></li>
-                        <li><a href="find-us.html">Find Us</a></li>
-                        <li><a href="contact.html">Contact</a></li>
-                    </ul>
-                </div>
-                <div class="footer-section">
-                    <h4>Customer Service</h4>
-                    <ul>
-                        <li><a href="#">FAQ</a></li>
-                        <li><a href="#">Privacy Policy</a></li>
-                        <li><a href="#">Terms & Conditions</a></li>
-                        <li><a href="admin/login.php">Admin Login</a></li>
-                    </ul>
-                </div>
-                <div class="footer-section">
-                    <h4>Contact Info</h4>
-                    <p><i class="fas fa-phone"></i> +60 4-733-1234</p>
-                    <p><i class="fas fa-envelope"></i> hello@minxu.com</p>
-                    <p><i class="fas fa-clock"></i> 10:00 AM - 10:00 PM</p>
-                </div>
             </div>
+            
             <div class="footer-bottom">
-                <p>&copy; 2024 MinXu. All rights reserved. | Designed by KCDIM1105B</p>
+                <div class="footer-bottom-content">
+                    <div class="footer-bottom-main">
+                        <div class="footer-copyright-new">
+                            <span class="copyright-text">&copy; <span id="currentYear">2025</span> Minxu MY SDN BHD</span>
+                            <span class="copyright-separator">•</span>
+                            <span class="copyright-location">Made with <span class="heart">❤️</span> in Malaysia</span>
+                        </div>
+                        <div class="footer-tagline-new">
+                            <span class="tagline-item">Premium Quality</span>
+                            <span class="tagline-separator">•</span>
+                            <span class="tagline-item">Affordable Prices</span>
+                            <span class="tagline-separator">•</span>
+                            <span class="tagline-item">Daily Happiness</span>
+                        </div>
+                    </div>
+                    <div class="footer-bottom-actions">
+                        <div class="footer-legal-links">
+                            <a href="#">Privacy</a>
+                            <span class="link-separator">•</span>
+                            <a href="#">Terms</a>
+                            <span class="link-separator">•</span>
+                            <a href="#">Cookies</a>
+                        </div>
+                        <div class="footer-social-single">
+                            <a href="https://www.facebook.com/share/1DEb5E8agv/?mibextid=wwXIfr" target="_blank" class="footer-social-link" title="Facebook" aria-label="Facebook">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+                                </svg>
+                            </a>
+                            <a href="https://www.tiktok.com/@4imanrafiqq_?_r=1&_t=ZS-92xu9E7VukP" target="_blank" class="footer-social-link" title="TikTok" aria-label="TikTok">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
             </div>
         </div>
     </footer>
 
-    <script src="js/script.js"></script>
+    <!-- Shopping Cart Sidebar - Enhanced with TikTok Shop Style -->
+    <div class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h3>🛒 Shopping Cart</h3>
+            <button class="close-cart" onclick="closeCart()">✕</button>
+        </div>
+        
+        <div class="cart-items" id="cartItems">
+            <div class="empty-cart">
+                <div class="empty-cart-icon">🛒</div>
+                <p>Your cart is empty</p>
+                <p style="font-size: 14px; color: #999; margin: 10px 0;">Add items from our menu!</p>
+                <a href="menu.html" class="shop-now-btn">Browse Menu</a>
+            </div>
+        </div>
+        
+        <div class="cart-footer" id="cartFooter" style="display: none;">
+            <div class="cart-summary">
+                <div class="cart-summary-row">
+                    <span>Subtotal:</span>
+                    <span class="subtotal-amount" id="cartSubtotal">RM 0.00</span>
+                </div>
+                <div class="cart-summary-row discount-row" style="display: none;">
+                    <span>Member Discount:</span>
+                    <span class="discount-amount" id="cartDiscount" style="color: #2ECC71; font-weight: 700;">-RM 0.00</span>
+                </div>
+                <div class="cart-summary-row">
+                    <span>Tax (6%):</span>
+                    <span class="tax-amount" id="cartTax">RM 0.00</span>
+                </div>
+                <div class="cart-total">
+                    <span>Total:</span>
+                    <span class="total-amount" id="cartTotal">RM 0.00</span>
+                </div>
+            </div>
+            <button class="checkout-btn" onclick="handleCheckout()">Proceed to Checkout</button>
+            <button class="continue-shopping-btn" onclick="closeCart()">Continue Shopping</button>
+        </div>
+    </div>
+
+    <!-- Login/Register Modal - Enhanced -->
+    <div class="auth-modal" id="authModal">
+        <div class="auth-modal-content">
+            <button class="close-modal" onclick="closeAuthModal()">✕</button>
+            
+            <!-- Login Form -->
+            <div class="auth-form" id="loginForm">
+                <div class="auth-header">
+                    <div class="auth-icon">👤</div>
+                    <h2>Welcome Back!</h2>
+                    <p class="auth-subtitle">Login to access exclusive member benefits and special offers</p>
+                </div>
+                
+                <form onsubmit="handleLogin(event)">
+                    <div class="input-group">
+                        <label>Email Address</label>
+                        <input type="email" id="loginEmail" placeholder="your@email.com" required>
+                    </div>
+                    <div class="input-group">
+                        <label>Password</label>
+                        <input type="password" id="loginPassword" placeholder="Enter your password" required>
+                    </div>
+                    <div class="form-options">
+                        <label class="remember-me">
+                            <input type="checkbox"> Remember me
+                        </label>
+                        <a href="#" class="forgot-password">Forgot password?</a>
+                    </div>
+                    <button type="submit" class="auth-submit-btn">Login to MinXu</button>
+                </form>
+                
+                <p class="auth-switch">Don't have an account? <a href="#" onclick="switchToRegister()">Register now</a></p>
+            </div>
+
+            <!-- Register Form -->
+            <div class="auth-form" id="registerForm" style="display: none;">
+                <div class="auth-header">
+                    <div class="auth-icon">🎉</div>
+                    <h2>Join MinXu Family!</h2>
+                    <p class="auth-subtitle">Create an account to enjoy member-exclusive benefits and rewards</p>
+                </div>
+                
+                <form onsubmit="handleRegister(event)">
+                    <div class="input-group">
+                        <label>Full Name</label>
+                        <input type="text" id="registerName" placeholder="Your full name" required>
+                    </div>
+                    <div class="input-group">
+                        <label>Email Address</label>
+                        <input type="email" id="registerEmail" placeholder="your@email.com" required>
+                    </div>
+                    <div class="input-group">
+                        <label>Password (min. 6 characters)</label>
+                        <input type="password" id="registerPassword" placeholder="Create a strong password" required minlength="6">
+                    </div>
+                    <div class="input-group">
+                        <label>Confirm Password</label>
+                        <input type="password" id="registerConfirmPassword" placeholder="Re-enter password" required>
+                    </div>
+                    <div class="form-checkbox">
+                        <label>
+                            <input type="checkbox" required> I agree to MinXu's <a href="#">Terms & Conditions</a> and <a href="#">Privacy Policy</a>
+                        </label>
+                    </div>
+                    <button type="submit" class="auth-submit-btn">Create My Account</button>
+                </form>
+                
+                <p class="auth-switch">Already have an account? <a href="#" onclick="switchToLogin()">Login here</a></p>
+            </div>
+        </div>
+    </div>
+
+  <script src="script.js"></script>
 </body>
 </html>

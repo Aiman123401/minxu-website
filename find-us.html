@@ -3,172 +3,470 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Find Us - MinXu</title>
-    <link rel="stylesheet" href="css/style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <title> Find Us - MinXu</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
 </head>
 <body>
-    <nav class="navbar">
-        <div class="container">
-            <div class="logo">
-                <img src="images/logo.png" alt="MinXu Logo" class="logo-img">
+    <!-- Top Navigation Bar - UPGRADED -->
+    <nav class="top-nav">
+        <div class="top-nav-container">
+            <!-- Logo -->
+            <a href="index.html" class="logo">
+                <!-- LOGO IMAGE - Add your logo to images/logo/logo.png -->
+                <img src="images/logo/logo.png" alt="MinXu Logo" class="logo-image" onerror="this.style.display='none'; this.nextElementSibling.style.display='inline-block';">
+                <span class="logo-icon" style="display: none;">🍦</span>
                 <span class="logo-text">MinXu</span>
+            </a>
+            
+            <!-- Desktop Navigation (Full Menu Bar) -->
+            <div class="desktop-nav">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="about.html" class="nav-link">About Us</a>
+                <a href="menu.html" class="nav-link">Menu</a>
+                <a href="find-us.html" class="nav-link active">Find Us</a>
+                <a href="customer-review.html" class="nav-link">Reviews</a>
+                <a href="contact.html" class="nav-link">Contact</a>
             </div>
-            <ul class="nav-menu">
-                <li><a href="index.html">Home</a></li>
-                <li><a href="about.html">About Us</a></li>
-                <li><a href="menu.html">Menu</a></li>
-                <li><a href="find-us.html" class="active">Find Us</a></li>
-                <li><a href="reviews.html">Reviews</a></li>
-                <li><a href="news.html">News & Promos</a></li>
-                <li><a href="contact.html">Contact</a></li>
-            </ul>
-            <div class="hamburger">
-                <span></span>
-                <span></span>
-                <span></span>
+
+            <!-- Right Actions (Cart & Login) -->
+            <div class="nav-actions">
+                <button class="cart-btn" id="cartBtn" onclick="openCart()">
+                    <span class="cart-icon">🛒</span>
+                    <span class="cart-count" id="cartCount">0</span>
+                </button>
+                <button class="login-btn" id="loginBtn">
+                    <span class="user-icon">👤</span>
+                    <span class="login-text">Login</span>
+                </button>
             </div>
+
+            <!-- Mobile Menu Toggle (Hamburger) -->
+            <button class="mobile-menu-toggle" id="mobileMenuBtn">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+
+        <!-- Mobile Navigation (Hidden by default, shown on mobile) -->
+        <div class="mobile-nav" id="mobileNav">
+            <a href="index.html" class="mobile-nav-link">Home</a>
+            <a href="about.html" class="mobile-nav-link">About Us</a>
+            <a href="menu.html" class="mobile-nav-link">Menu</a>
+            <a href="find-us.html" class="mobile-nav-link active">Find Us</a>
+            <a href="customer-review.html" class="mobile-nav-link">Reviews</a>
+            <a href="contact.html" class="mobile-nav-link">Contact</a>
         </div>
     </nav>
 
-    <section class="page-header">
-        <div class="container">
-            <h1>Find Our Stores</h1>
-            <p>Visit us at your nearest MinXu location</p>
-        </div>
-    </section>
 
-    <section class="stores-section">
-        <div class="container">
-            <h2 class="section-title">Our Locations</h2>
-            <div class="stores-grid" id="storesContainer">
-                <!-- Stores loaded from database -->
+    <!-- Luxury Sporty Page Header -->
+    <div class="find-us-hero">
+        <div class="find-us-hero-content">
+            <div class="find-us-badge">📍 Current Location</div>
+            <h1>Find MinXu Store</h1>
+            <p class="find-us-subtitle">Experience Premium Quality at Our Flagship Location</p>
+            <div class="find-us-stats">
+                <div class="hero-stat">
+                    <span class="stat-number">9+</span>
+                    <span class="stat-label">Locations</span>
+                </div>
+                <div class="hero-stat">
+                    <span class="stat-number">10AM</span>
+                    <span class="stat-label">Opening</span>
+                </div>
+                <div class="hero-stat">
+                    <span class="stat-number">10PM</span>
+                    <span class="stat-label">Closing</span>
+                </div>
             </div>
         </div>
-    </section>
+    </div>
 
-    <section class="map-section">
-        <div class="container">
-            <h2 class="section-title">Interactive Map</h2>
-            <p style="text-align: center; margin-bottom: 2rem;">Click on a store card above to view its location on Google Maps</p>
-            <div class="map-placeholder">
-                <iframe 
-                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d127347.85903237434!2d100.31282287454!3d6.11598987344!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x304ca5454c5d39a5%3A0xb3f0dcb86e43062d!2sAlor%20Setar%2C%20Kedah!5e0!3m2!1sen!2smy!4v1234567890"
-                    width="100%" 
-                    height="450" 
-                    style="border:0; border-radius: 15px;" 
-                    allowfullscreen="" 
-                    loading="lazy">
-                </iframe>
-            </div>
-        </div>
-    </section>
-
-    <footer class="footer">
-        <div class="container">
-            <div class="footer-content">
-                <div class="footer-section">
-                    <h3>MinXu</h3>
-                    <p>Making happiness affordable, one scoop at a time.</p>
-                    <div class="social-links">
-                        <a href="#"><i class="fab fa-facebook"></i></a>
-                        <a href="#"><i class="fab fa-instagram"></i></a>
-                        <a href="#"><i class="fab fa-twitter"></i></a>
-                        <a href="#"><i class="fab fa-tiktok"></i></a>
+    <!-- Store Location with Google Maps - Luxury Sporty Layout -->
+    <section class="store-location-section-luxury">
+        <div class="content-container">
+            <div class="store-location-wrapper-luxury">
+                <!-- Google Maps Embed - Left Side -->
+                <div class="store-map-container-luxury">
+                    <div class="map-header-luxury">
+                        <h3>📍 Live Location</h3>
+                        <span class="map-status">● Open Now</span>
+                    </div>
+                    <div class="map-wrapper-luxury">
+                        <iframe 
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3972.456!2d100.4741!3d5.7474!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x304b3a1b1b1b1b1b%3A0x1b1b1b1b1b1b1b1b!2sUiTM%20Kedah!5e0!3m2!1sen!2smy!4v1234567890123!5m2!1sen!2smy"
+                            width="100%" 
+                            height="100%" 
+                            style="border:0;" 
+                            allowfullscreen="" 
+                            loading="lazy" 
+                            referrerpolicy="no-referrer-when-downgrade"
+                            title="MinXu Store Location - Near UiTM Kedah">
+                        </iframe>
                     </div>
                 </div>
-                <div class="footer-section">
-                    <h4>Quick Links</h4>
-                    <ul>
-                        <li><a href="about.html">About Us</a></li>
-                        <li><a href="menu.html">Menu</a></li>
-                        <li><a href="find-us.html">Find Us</a></li>
-                        <li><a href="contact.html">Contact</a></li>
-                    </ul>
-                </div>
-                <div class="footer-section">
-                    <h4>Customer Service</h4>
-                    <ul>
-                        <li><a href="#">FAQ</a></li>
-                        <li><a href="#">Privacy Policy</a></li>
-                        <li><a href="#">Terms & Conditions</a></li>
-                        <li><a href="admin/login.php">Admin Login</a></li>
-                    </ul>
-                </div>
-                <div class="footer-section">
-                    <h4>Contact Info</h4>
-                    <p><i class="fas fa-phone"></i> +60 4-733-1234</p>
-                    <p><i class="fas fa-envelope"></i> hello@minxu.com</p>
-                    <p><i class="fas fa-clock"></i> 10:00 AM - 10:00 PM</p>
+                
+                <!-- Store Information Card - Right Side -->
+                <div class="store-info-card-luxury">
+                    <div class="store-header-luxury">
+                        <div class="store-icon-luxury">📍</div>
+                        <div>
+                            <h2>MinXu Near UiTM Kedah</h2>
+                            <p class="store-tagline-luxury">Student-Friendly Store • Premium Experience</p>
+                            <div class="store-status-badge">
+                                <span class="status-dot"></span>
+                                <span>Open Now</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="store-details-luxury">
+                        <div class="store-detail-item-luxury">
+                            <div class="detail-icon-luxury">📍</div>
+                            <div class="detail-content">
+                                <h4>Address</h4>
+                                <p>Near UiTM Kedah<br>Merbok, Kedah<br>08400 Kedah, Malaysia</p>
+                            </div>
+                        </div>
+                        
+                        <div class="store-detail-item-luxury">
+                            <div class="detail-icon-luxury">⏰</div>
+                            <div class="detail-content">
+                                <h4>Operating Hours</h4>
+                                <p><strong>Monday - Sunday:</strong> 10:00 AM - 10:00 PM</p>
+                                <p class="hours-note-luxury">Open daily including public holidays</p>
+                            </div>
+                        </div>
+                        
+                        <div class="store-detail-item-luxury">
+                            <div class="detail-icon-luxury">📧</div>
+                            <div class="detail-content">
+                                <h4>Contact</h4>
+                                <p><strong>Email:</strong> minxuhq@gmail.com</p>
+                            </div>
+                        </div>
+                        
+                        <div class="store-detail-item-luxury">
+                            <div class="detail-icon-luxury">🚗</div>
+                            <div class="detail-content">
+                                <h4>Parking & Access</h4>
+                                <p>Convenient parking available<br>Easy access for students and visitors<br>Near UiTM Kedah campus</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="store-actions-luxury">
+                        <a href="https://www.google.com/maps/search/?api=1&query=UiTM+Kedah+Merbok" target="_blank" class="direction-btn-luxury">
+                            <span>🗺️</span> Get Directions
+                        </a>
+                    </div>
                 </div>
             </div>
+        </div>
+    </section>
+
+    <!-- Additional Information - Sporty Cards -->
+    <section class="store-info-extra-luxury">
+        <div class="content-container">
+            <div class="info-cards-grid-luxury">
+                <div class="info-card-luxury">
+                    <div class="info-card-icon-luxury">🚗</div>
+                    <h3>Easy Access</h3>
+                    <p>Located in the heart of KLCC, easily accessible by public transport (LRT, MRT) and car.</p>
+                </div>
+                <div class="info-card-luxury">
+                    <div class="info-card-icon-luxury">🅿️</div>
+                    <h3>Parking Available</h3>
+                    <p>Convenient parking facilities with validation available for our customers.</p>
+                </div>
+                        <div class="info-card-luxury">
+                            <div class="info-card-icon-luxury">🎓</div>
+                            <h3>Student-Friendly</h3>
+                            <p>Located near UiTM Kedah campus, perfect for students to enjoy affordable premium treats.</p>
+                        </div>
+                        <div class="info-card-luxury">
+                            <div class="info-card-icon-luxury">🛍️</div>
+                            <h3>Convenient Location</h3>
+                            <p>Easy access with parking facilities. Perfect spot to grab your favorite MinXu treats.</p>
+                        </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Coming Soon Locations - Luxury Sporty Design -->
+    <section class="coming-soon-section-luxury">
+        <div class="coming-soon-background">
+            <div class="content-container">
+                <div class="coming-soon-content-luxury">
+                    <div class="coming-soon-icon-wrapper">
+                        <div class="coming-soon-icon">🚀</div>
+                        <div class="pulse-ring"></div>
+                        <div class="pulse-ring ring-2"></div>
+                    </div>
+                    <div class="coming-soon-text">
+                        <h2>More Locations Coming Soon!</h2>
+                        <p class="coming-soon-lead">We're expanding rapidly across Malaysia!</p>
+                        <p class="coming-soon-desc">More MinXu stores will be opening soon in strategic locations. Be the first to know when we launch in your area!</p>
+                        
+                        <div class="coming-soon-locations-grid">
+                            <div class="coming-location-card">
+                                <div class="location-badge coming">Coming Soon</div>
+                                <h4>MinXu Pavilion</h4>
+                                <p>Bukit Bintang, KL</p>
+                                <span class="eta">Q2 2025</span>
+                            </div>
+                            <div class="coming-location-card">
+                                <div class="location-badge coming">Coming Soon</div>
+                                <h4>MinXu Mid Valley</h4>
+                                <p>Mid Valley City</p>
+                                <span class="eta">Q2 2025</span>
+                            </div>
+                            <div class="coming-location-card">
+                                <div class="location-badge coming">Coming Soon</div>
+                                <h4>MinXu Sunway Pyramid</h4>
+                                <p>Petaling Jaya</p>
+                                <span class="eta">Q3 2025</span>
+                            </div>
+                            <div class="coming-location-card">
+                                <div class="location-badge coming">Coming Soon</div>
+                                <h4>MinXu 1 Utama</h4>
+                                <p>Bandar Utama</p>
+                                <span class="eta">Q3 2025</span>
+                            </div>
+                        </div>
+                        
+                        <div class="franchise-cta">
+                            <p class="franchise-text">Interested in opening a MinXu franchise in your area?</p>
+                            <a href="contact.html" class="franchise-btn-luxury">
+                                <span>💼</span> Become a Franchise Partner
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer - Enhanced -->
+    <footer class="footer-enhanced">
+        <div class="footer-container">
+            <div class="footer-main">
+                <div class="footer-column footer-brand">
+                    <div class="footer-logo">
+                        <!-- FOOTER LOGO IMAGE - Add your logo to images/logo/logo.png -->
+                        <img src="images/logo/logo.png" alt="MinXu Logo" class="logo-image footer-logo-img" onerror="this.style.display='none'; this.nextElementSibling.style.display='inline-block';">
+                        <span class="logo-icon" style="display: none;">🍦</span>
+                        <span class="logo-text">MinXu</span>
+                    </div>
+                    <p>Making happiness accessible through premium quality desserts and beverages at affordable prices. Join thousands of satisfied customers who trust MinXu for their daily sweet treats.</p>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="about.html">About MinXu</a></li>
+                        <li><a href="menu.html">Our Menu</a></li>
+                        <li><a href="find-us.html">Store Locations</a></li>
+                        <li><a href="customer-review.html">Customer Reviews</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="contact.html#message">Career Opportunities</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Customer Service</h3>
+                    <ul>
+                        <li><a href="contact.html#faq">FAQ & Help Center</a></li>
+                        <li><a href="contact.html#message">Franchise Inquiry</a></li>
+                        <li><a href="customer-review.html#write-review">Feedback Form</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Get In Touch</h3>
+                    <ul class="contact-info">
+                        <li>
+                            <span class="contact-icon">📧</span>
+                            <span>minxuhq@gmail.com</span>
+                        </li>
+                        <li>
+                            <span class="contact-icon">📍</span>
+                            <span>Merbok, Kedah, Malaysia</span>
+                        </li>
+                        <li>
+                            <span class="contact-icon">⏰</span>
+                            <span>Daily: 10:00 AM - 10:00 PM</span>
+                        </li>
+                    </ul>
+                    <div class="newsletter-signup">
+                        <h4>Newsletter</h4>
+                        <p style="font-size: 13px; margin-bottom: 10px; color: rgba(255,255,255,0.8);">Get updates & exclusive offers</p>
+                        <form class="newsletter-form" onsubmit="handleNewsletter(event)">
+                            <input type="email" placeholder="Enter your email" required>
+                            <button type="submit">Subscribe</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+            
             <div class="footer-bottom">
-                <p>&copy; 2024 MinXu. All rights reserved. | Designed by KCDIM1105B</p>
+                <div class="footer-bottom-content">
+                    <div class="footer-bottom-main">
+                        <div class="footer-copyright-new">
+                            <span class="copyright-text">&copy; <span id="currentYear">2025</span> Minxu MY SDN BHD</span>
+                            <span class="copyright-separator">•</span>
+                            <span class="copyright-location">Made with <span class="heart">❤️</span> in Malaysia</span>
+                        </div>
+                        <div class="footer-tagline-new">
+                            <span class="tagline-item">Premium Quality</span>
+                            <span class="tagline-separator">•</span>
+                            <span class="tagline-item">Affordable Prices</span>
+                            <span class="tagline-separator">•</span>
+                            <span class="tagline-item">Daily Happiness</span>
+                        </div>
+                    </div>
+                    <div class="footer-bottom-actions">
+                        <div class="footer-legal-links">
+                            <a href="#">Privacy</a>
+                            <span class="link-separator">•</span>
+                            <a href="#">Terms</a>
+                            <span class="link-separator">•</span>
+                            <a href="#">Cookies</a>
+                        </div>
+                        <div class="footer-social-single">
+                            <a href="https://www.facebook.com/share/1DEb5E8agv/?mibextid=wwXIfr" target="_blank" class="footer-social-link" title="Facebook" aria-label="Facebook">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+                                </svg>
+                            </a>
+                            <a href="https://www.tiktok.com/@4imanrafiqq_?_r=1&_t=ZS-92xu9E7VukP" target="_blank" class="footer-social-link" title="TikTok" aria-label="TikTok">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
             </div>
         </div>
     </footer>
 
-    <script src="js/script.js"></script>
-    <style>
-        .stores-section {
-            padding: 5rem 0;
-            background: var(--bg-light);
-        }
+    <!-- Shopping Cart Sidebar - Enhanced with TikTok Shop Style -->
+    <div class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h3>🛒 Shopping Cart</h3>
+            <button class="close-cart" onclick="closeCart()">✕</button>
+        </div>
         
-        .stores-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-            gap: 2rem;
-        }
+        <div class="cart-items" id="cartItems">
+            <div class="empty-cart">
+                <div class="empty-cart-icon">🛒</div>
+                <p>Your cart is empty</p>
+                <p style="font-size: 14px; color: #999; margin: 10px 0;">Add items from our menu!</p>
+                <a href="menu.html" class="shop-now-btn">Browse Menu</a>
+            </div>
+        </div>
         
-        .store-card {
-            background: white;
-            padding: 2rem;
-            border-radius: 15px;
-            box-shadow: var(--shadow);
-            transition: all 0.3s ease;
-        }
-        
-        .store-card:hover {
-            transform: translateY(-5px);
-            box-shadow: var(--shadow-hover);
-        }
-        
-        .store-card h3 {
-            color: var(--primary-color);
-            margin-bottom: 1rem;
-            display: flex;
-            align-items: center;
-            gap: 0.5rem;
-        }
-        
-        .store-card p {
-            margin: 0.8rem 0;
-            color: var(--text-light);
-            display: flex;
-            align-items: flex-start;
-            gap: 0.5rem;
-        }
-        
-        .store-card i {
-            color: var(--secondary-color);
-            margin-top: 3px;
-        }
-        
-        .store-card .btn {
-            margin-top: 1rem;
-            width: 100%;
-        }
-        
-        .map-section {
-            padding: 5rem 0;
-        }
-        
-        .map-placeholder {
-            box-shadow: var(--shadow);
-            border-radius: 15px;
-            overflow: hidden;
-        }
-    </style>
+        <div class="cart-footer" id="cartFooter" style="display: none;">
+            <div class="cart-summary">
+                <div class="cart-summary-row">
+                    <span>Subtotal:</span>
+                    <span class="subtotal-amount" id="cartSubtotal">RM 0.00</span>
+                </div>
+                <div class="cart-summary-row discount-row" style="display: none;">
+                    <span>Member Discount:</span>
+                    <span class="discount-amount" id="cartDiscount" style="color: #2ECC71; font-weight: 700;">-RM 0.00</span>
+                </div>
+                <div class="cart-summary-row">
+                    <span>Tax (6%):</span>
+                    <span class="tax-amount" id="cartTax">RM 0.00</span>
+                </div>
+                <div class="cart-total">
+                    <span>Total:</span>
+                    <span class="total-amount" id="cartTotal">RM 0.00</span>
+                </div>
+            </div>
+            <button class="checkout-btn" onclick="handleCheckout()">Proceed to Checkout</button>
+            <button class="continue-shopping-btn" onclick="closeCart()">Continue Shopping</button>
+        </div>
+    </div>
+
+    <!-- Login/Register Modal - Enhanced -->
+    <div class="auth-modal" id="authModal">
+        <div class="auth-modal-content">
+            <button class="close-modal" onclick="closeAuthModal()">✕</button>
+            
+            <!-- Login Form -->
+            <div class="auth-form" id="loginForm">
+                <div class="auth-header">
+                    <div class="auth-icon">👤</div>
+                    <h2>Welcome Back!</h2>
+                    <p class="auth-subtitle">Login to access exclusive member benefits and special offers</p>
+                </div>
+                
+                <form onsubmit="handleLogin(event)">
+                    <div class="input-group">
+                        <label>Email Address</label>
+                        <input type="email" id="loginEmail" placeholder="your@email.com" required>
+                    </div>
+                    <div class="input-group">
+                        <label>Password</label>
+                        <input type="password" id="loginPassword" placeholder="Enter your password" required>
+                    </div>
+                    <div class="form-options">
+                        <label class="remember-me">
+                            <input type="checkbox"> Remember me
+                        </label>
+                        <a href="#" class="forgot-password">Forgot password?</a>
+                    </div>
+                    <button type="submit" class="auth-submit-btn">Login to MinXu</button>
+                </form>
+                
+                <p class="auth-switch">Don't have an account? <a href="#" onclick="switchToRegister()">Register now</a></p>
+            </div>
+
+            <!-- Register Form -->
+            <div class="auth-form" id="registerForm" style="display: none;">
+                <div class="auth-header">
+                    <div class="auth-icon">🎉</div>
+                    <h2>Join MinXu Family!</h2>
+                    <p class="auth-subtitle">Create an account to enjoy member-exclusive benefits and rewards</p>
+                </div>
+                
+                <form onsubmit="handleRegister(event)">
+                    <div class="input-group">
+                        <label>Full Name</label>
+                        <input type="text" id="registerName" placeholder="Your full name" required>
+                    </div>
+                    <div class="input-group">
+                        <label>Email Address</label>
+                        <input type="email" id="registerEmail" placeholder="your@email.com" required>
+                    </div>
+                    <div class="input-group">
+                        <label>Password (min. 6 characters)</label>
+                        <input type="password" id="registerPassword" placeholder="Create a strong password" required minlength="6">
+                    </div>
+                    <div class="input-group">
+                        <label>Confirm Password</label>
+                        <input type="password" id="registerConfirmPassword" placeholder="Re-enter password" required>
+                    </div>
+                    <div class="form-checkbox">
+                        <label>
+                            <input type="checkbox" required> I agree to MinXu's <a href="#">Terms & Conditions</a> and <a href="#">Privacy Policy</a>
+                        </label>
+                    </div>
+                    <button type="submit" class="auth-submit-btn">Create My Account</button>
+                </form>
+                
+                <p class="auth-switch">Already have an account? <a href="#" onclick="switchToLogin()">Login here</a></p>
+            </div>
+        </div>
+    </div>
+
+  <script src="script.js"></script>
 </body>
 </html>
